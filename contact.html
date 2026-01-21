@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | TrekZone</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f4f4f4;}
+header{
+    background:#2f6f4e;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+nav a{color:white;margin-left:15px;text-decoration:none;}
+section{
+    padding:40px;
+    background:white;
+    margin:20px;
+    border-radius:6px;
+}
+input,textarea{
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+}
+button{
+    background:#f28c28;
+    border:none;
+    padding:10px;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>TrekZone</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>Email: contact@trekzone.ma</p>
+    <p>Phone: +212 6 00 00 00 00</p>
+
+    <form onsubmit="sendMsg(event)">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea placeholder="Your message"></textarea>
+        <button>Send</button>
+    </form>
+</section>
+
+<script>
+function sendMsg(e){
+    e.preventDefault();
+    alert("Message sent (demo)");
+}
+</script>
+
+</body>
+</html>

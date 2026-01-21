@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TrekZone | Home</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+header{
+    background:#2f6f4e;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav a{
+    color:white;
+    margin-left:15px;
+    text-decoration:none;
+}
+.hero{
+    text-align:center;
+    padding:70px;
+    background:#e9f5ef;
+}
+.hero button{
+    background:#f28c28;
+    border:none;
+    padding:12px 25px;
+    color:white;
+    cursor:pointer;
+}
+.products{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+.card{
+    background:white;
+    padding:15px;
+    width:30%;
+    border-radius:6px;
+}
+footer{
+    text-align:center;
+    padding:10px;
+    background:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>TrekZone</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Explore More, Worry Less</h1>
+    <p>Camping & Hiking Equipment</p>
+    <button onclick="goShop()">Shop Now</button>
+</section>
+
+<section class="products">
+    <div class="card">
+        <h3>Tent</h3>
+        <p>Strong camping tent</p>
+        <b>1200 MAD</b>
+    </div>
+    <div class="card">
+        <h3>Backpack</h3>
+        <p>Light hiking backpack</p>
+        <b>450 MAD</b>
+    </div>
+    <div class="card">
+        <h3>Sleeping Bag</h3>
+        <p>Warm & comfy</p>
+        <b>300 MAD</b>
+    </div>
+</section>
+
+<footer>© 2026 TrekZone</footer>
+
+<script>
+function goShop(){
+    window.location.href="collection.html";
+}
+</script>
+
+</body>
+</html>

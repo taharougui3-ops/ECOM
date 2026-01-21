@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TrekZone | Collection</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f4f4f4;}
+header{
+    background:#2f6f4e;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+nav a{color:white;margin-left:15px;text-decoration:none;}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:20px;
+}
+.item{
+    background:white;
+    padding:15px;
+    border-radius:6px;
+}
+button{
+    background:#f28c28;
+    border:none;
+    padding:8px;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>TrekZone</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="grid">
+    <div class="item">
+        <h3>Tent</h3>
+        <p>High quality tent</p>
+        <b>1200 MAD</b><br><br>
+        <button onclick="addToCart()">Add to cart</button>
+    </div>
+
+    <div class="item">
+        <h3>Backpack</h3>
+        <p>Hiking backpack</p>
+        <b>450 MAD</b><br><br>
+        <button onclick="addToCart()">Add to cart</button>
+    </div>
+
+    <div class="item">
+        <h3>Sleeping Bag</h3>
+        <p>Warm sleeping bag</p>
+        <b>300 MAD</b><br><br>
+        <button onclick="addToCart()">Add to cart</button>
+    </div>
+</section>
+
+<script>
+function addToCart(){
+    alert("Product added (static version)");
+}
+</script>
+
+</body>
+</html>
